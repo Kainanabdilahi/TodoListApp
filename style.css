@@ -1,0 +1,93 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif, sans-serif;
+  transition: 0.3s;
+}
+body {
+  background-color: #eee;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+}
+#modeBtn {
+  cursor: pointer;
+}
+.changeMode {
+  background-color: rgb(100, 19, 182);
+  color: white;
+}
+.container {
+  width: 60%;
+  border-radius: 10px;
+  margin: 10px auto;
+  padding: 15px;
+}
+#taskForm {
+  display: flex;
+  text-align: center;
+  justify-content: space-around;
+  gap: 10px;
+  margin-bottom: 30px;
+  margin-top: 10px;
+  background-color: white;
+  padding: 10px 10px;
+  border-radius: 5px;
+}
+#taskInput {
+  width: 100%;
+  padding: 15px 5px;
+  font-size: 18px;
+  border: none;
+  outline: none;
+}
+
+#taskInput:focus {
+  outline: none;
+}
+
+#taskSubmit {
+  background-color: rgb(100, 19, 182);
+  color: white;
+  padding: 10px 10px;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+#taskSubmit:hover {
+  background-color: blueviolet;
+  border: 0;
+}
+.tasks {
+  width: 100%;
+}
+.task {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  padding: 20px 10px;
+  background-color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.task h3 {
+  align-self: center;
+  color: black;
+}
+.deleteTask {
+  background-color: rgb(228, 59, 44);
+  color: white;
+  padding: 10px 10px;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.deleteTask:hover {
+  background-color: rgb(255, 21, 0);
+  border: 0;
+}
+.completed {
+  opacity: 50%;
+}
